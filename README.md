@@ -311,6 +311,87 @@ class Engineer:
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎨 <a href="https://github.com/abduallahJamal/doc-format-skills">doc-format-skills</a></h3>
+      <p>
+        Arabic-first <b>document formatting suite</b> — messy Word in, unified documents out: <b>3 Agent Skills</b> for <b>OpenCode</b>, <b>Claude Code</b>, <b>Codex CLI</b>, and <b>DeepSeek Harness</b> — <code>docx-reformatter</code> (chaotic .docx rebuilt into unified styles with a <b>word-fingerprint parity gate</b>, Arabic RTL typography, rebuilt tables, auto TOC &amp; page numbers), <code>official-docs</code> (official letters/memos/minutes/decisions from data JSON), and <code>tender-booklet</code> (cover, TOC, mixed portrait/landscape sections, computed price totals).
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-python--docx-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python + python-docx" />
+        <img src="https://img.shields.io/badge/Skills-3-818cf8?style=flat-square" alt="3 Skills" />
+        <img src="https://img.shields.io/badge/Gates-Fingerprint_%C2%B7_R1--R5_Verified-22c55e?style=flat-square" alt="Fingerprint + R1–R5 Gates" />
+        <img src="https://img.shields.io/badge/Bilingual-AR_RTL_%C2%B7_EN-a78bfa?style=flat-square" alt="Bilingual AR RTL · EN" />
+        <img src="https://img.shields.io/github/actions/workflow/status/abduallahJamal/doc-format-skills/validate.yml?branch=main&style=flat-square&label=CI&color=0ea5a4" alt="CI Status" />
+        <img src="https://img.shields.io/github/stars/abduallahJamal/doc-format-skills?style=flat-square&color=f59e0b" alt="Stars" />
+      </p>
+      <p>
+        <a href="https://github.com/abduallahJamal/doc-format-skills"><b>View Repository →</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/abduallahJamal/doc-format-skills/blob/main/README.ar.md"><b>التوثيق بالعربية →</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧬 <a href="https://github.com/abduallahJamal/resurrection-skills">resurrection-skills</a></h3>
+      <p>
+        <b>Proof-carrying binary resurrection suite</b> — dead libraries in, <b>proven replacements</b> out: <b>2 Agent Skills</b> for <b>OpenCode</b>, <b>Claude Code</b>, <b>Codex CLI</b>, and <b>DeepSeek Harness</b> — <code>lib-resurrect</code> (stdlib PE surface parity, optional Ghidra lift, then <b>differential fuzzing against the original binary</b> with per-function PASS/FAIL <b>certificates + counterexamples</b>) and <code>clean-room-clone</code> (legacy GUI recorded <b>black-box</b> via Win32 UI into a bilingual SPEC + runnable clone skeleton, destructive clicks skipped by safety rule).
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-Stdlib_Only-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Stdlib" />
+        <img src="https://img.shields.io/badge/Skills-2-818cf8?style=flat-square" alt="2 Skills" />
+        <img src="https://img.shields.io/badge/Proof-Differential_Fuzz_%C2%B7_G1--G4-22c55e?style=flat-square" alt="Differential Proof Gates" />
+        <img src="https://img.shields.io/badge/Ghidra-Lift_Optional-B81D13?style=flat-square" alt="Ghidra Lift (optional)" />
+        <img src="https://img.shields.io/badge/Bilingual-AR_RTL_%C2%B7_EN-a78bfa?style=flat-square" alt="Bilingual AR RTL · EN" />
+        <img src="https://img.shields.io/github/actions/workflow/status/abduallahJamal/resurrection-skills/validate.yml?branch=main&style=flat-square&label=CI&color=0ea5a4" alt="CI Status" />
+        <img src="https://img.shields.io/github/stars/abduallahJamal/resurrection-skills?style=flat-square&color=f59e0b" alt="Stars" />
+      </p>
+      <p>
+        <a href="https://github.com/abduallahJamal/resurrection-skills"><b>View Repository →</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/abduallahJamal/resurrection-skills/blob/main/README.ar.md"><b>التوثيق بالعربية →</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗂️ <a href="https://github.com/abduallahJamal/doc-pack-audit">doc-pack-audit</a></h3>
+      <p>
+        <b>Cross-document consistency auditor</b> for submission packs (tender · contract · loan · job) — reads a whole folder as <b>one truth</b> and flags contradictions between files (party names, national IDs, commercial registration, tax IDs, bank accounts, totals) plus missing attachments, every finding cited with <code>file + location</code> evidence, <b>before</b> the tender committee, bank, or client finds them. <b>1 Agent Skill</b> with a stdlib-only deterministic CLI for <b>OpenCode</b>, <b>Claude Code</b>, <b>Codex CLI</b>, and <b>DeepSeek Harness</b>.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-Stdlib_Only-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Stdlib" />
+        <img src="https://img.shields.io/badge/Skills-1-818cf8?style=flat-square" alt="1 Skill" />
+        <img src="https://img.shields.io/badge/Gates-A1--A7_Evidence_Cited-22c55e?style=flat-square" alt="A1–A7 Gates" />
+        <img src="https://img.shields.io/badge/Bilingual-AR_RTL_%C2%B7_EN-a78bfa?style=flat-square" alt="Bilingual AR RTL · EN" />
+        <img src="https://img.shields.io/github/actions/workflow/status/abduallahJamal/doc-pack-audit/validate.yml?branch=main&style=flat-square&label=CI&color=0ea5a4" alt="CI Status" />
+        <img src="https://img.shields.io/github/stars/abduallahJamal/doc-pack-audit?style=flat-square&color=f59e0b" alt="Stars" />
+      </p>
+      <p>
+        <a href="https://github.com/abduallahJamal/doc-pack-audit"><b>View Repository →</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/abduallahJamal/doc-pack-audit/blob/main/README.ar.md"><b>التوثيق بالعربية →</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖋️ <a href="https://github.com/abduallahJamal/qalam-skills">qalam-skills</a></h3>
+      <p>
+        Arabic-first Agent Skills for coding agents — <b>9 portable skills</b> plus a <b>stdlib-only Python toolkit</b>: resumable translation pipeline, <b>14-check quality gate</b>, six-category Arabic plurals, and RTL that does not depend on the model being careful — for <b>OpenCode</b>, <b>Claude Code</b>, <b>Codex CLI</b>, and <b>DeepSeek Harness</b>.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-Stdlib_Only-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Stdlib" />
+        <img src="https://img.shields.io/badge/Skills-9-818cf8?style=flat-square" alt="9 Skills" />
+        <img src="https://img.shields.io/badge/Gate-14_Checks-22c55e?style=flat-square" alt="14-Check Gate" />
+        <img src="https://img.shields.io/badge/Arabic-First_RTL-a78bfa?style=flat-square" alt="Arabic-First RTL" />
+        <img src="https://img.shields.io/github/actions/workflow/status/abduallahJamal/qalam-skills/ci.yml?branch=main&style=flat-square&label=CI&color=0ea5a4" alt="CI Status" />
+        <img src="https://img.shields.io/github/stars/abduallahJamal/qalam-skills?style=flat-square&color=f59e0b" alt="Stars" />
+      </p>
+      <p>
+        <a href="https://github.com/abduallahJamal/qalam-skills"><b>View Repository →</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/abduallahJamal/qalam-skills/blob/main/README.ar.md"><b>التوثيق بالعربية →</b></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
